@@ -1,0 +1,23 @@
+# Secrets — never commit these
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Database (local SQLite file — don't commit real data)
+*.db
+
+# Uploaded files (user data — don't commit)
+data/uploads/*
+!data/uploads/.gitkeep
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
